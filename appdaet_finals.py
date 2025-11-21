@@ -2,7 +2,7 @@ import requests
 import customtkinter as custom
 
 headers = {
-	"x-rapidapi-key": "36426e197amsh3433a95acce18d6p19150cjsn7ae40952d555", #DO NOT PUBLICIZE THIS AT ALL
+	"x-rapidapi-key": "", #DO NOT PUBLICIZE THIS AT ALL
 	"x-rapidapi-host": "sunrise-sunset-times.p.rapidapi.com"
 }
 
